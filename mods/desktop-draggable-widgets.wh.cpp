@@ -2,7 +2,7 @@
 // @id              desktop-draggable-widgets
 // @name            JonaOS Draggable Desktop Widgets
 // @description     Interactive desktop widgets with shortcuts to Wi-Fi, Hotspot and Bluetooth quick settings, music playback controls, live state indicators, and a one-click system-wide light/dark mode toggle.
-// @version         7.7
+// @version         7.9
 // @author          Jona like it, code it
 // @github          https://github.com/Stunning-dev
 // @include         windhawk.exe
